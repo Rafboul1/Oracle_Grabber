@@ -6,7 +6,7 @@ Il tente la création en continu avec un timing calibré sur le rate limit Oracl
 
 ## Pourquoi
 
-Les ressources ARM gratuites (4 OCPU / 24 Go) d'Oracle sont très demandées. Dans plusieurs régions (Paris, Francfort, Londres...), la capacité est épuisée et il faut re-tenter pendant des heures/jours. Ce script automatise ça proprement :
+Les ressources ARM gratuites (2 OCPU / 12 Go depuis juin 2026) d'Oracle sont très demandées. Dans plusieurs régions (Paris, Francfort, Londres...), la capacité est épuisée et il faut re-tenter pendant des heures/jours. Ce script automatise ça proprement :
 
 - **Stratégie "petit pied"** : commencer par 1 OCPU / 6 Go (configurable) maximise les chances ; il est possible de redimensionner plus tard.
 - **Rotation FD-1 → FD-2 → FD-3** : chaque Fault Domain a son propre pool — en essayer 3 triple les chances.
@@ -26,8 +26,8 @@ Les ressources ARM gratuites (4 OCPU / 24 Go) d'Oracle sont très demandées. Da
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USER/oracle-grabber.git
-cd oracle-grabber
+git clone https://github.com/Rafboul1/Oracle_Grabber.git
+cd Oracle_Grabber
 pip install -r requirements.txt
 cp config.example.json config.json
 ```
